@@ -1,0 +1,31 @@
+[
+  {
+    "result": true,
+    "gall_id": "programming",
+    "gall_no": "42",
+    "subject": "특수 &amp; 블록",
+    "fix": false,
+    "secret": false,
+    "memo": [
+      {"memo_block_8": "https://example.invalid/auto.jpg", "tag_value": "Dc_App_zzal_23"},
+      {"memo_block_0": "&lt;div&gt;본문 &amp; 설명&lt;/div&gt;"},
+      {"memo_block_1": "poll frame", "tag_value": "Dc_App_Vote"},
+      {"memo_block_2": "ai poll frame", "tag_value": "Dc_App_AiVote"},
+      {"memo_block_3": "movie frame", "tag_value": "Dc_App_Movie_7"},
+      {"memo_block_4": "movie frame", "tag_value": "Dc_App_Movie_2"},
+      {"memo_block_5": "https://example.invalid/ai.jpg", "tag_value": "Dc_App_Ai_9"},
+      {"memo_block_6": "&lt;img class='bigdccon' src='https://example.invalid/a'&gt;&lt;img class='bigdccon' src='https://example.invalid/b'&gt;", "dccon_idx": "11|dccon|22", "dccon_type": "bigdccon"},
+      {"memo_block_7": "https://example.invalid/photo.jpg", "tag_value": "Dc_App_Img_4"}
+    ],
+    "poll": [{"vote_confirm": "private-poll-code", "title": "선택 &amp; 질문", "end_date": "2026-12-31 23:59"}],
+    "aivote": [{"memo_block_2": "private-ai-key", "vote_confirm": "private-ai-confirm", "frame": "https://example.invalid/ai-poll", "end_date": "2026-12-31 23:59"}],
+    "movie": [
+      {"memo_block_4": "102", "mv_token": "private-movie-b", "mv_thumb": "https://example.invalid/thumb-b", "mv_desc": "영상 B", "mv_tags": "세 번째", "is_allow_down": "0"},
+      {"memo_block_3": "101", "mv_token": "private-movie-a", "mv_thumb": "https://example.invalid/thumb-a", "mv_desc": "영상 A &amp; B", "mv_tags": "첫 번째|둘째", "is_allow_down": "1"}
+    ],
+    "aiImg": [{"memo_block_5": "ai-image-reference", "hide_prompt": "1", "ct_img_url": "https://example.invalid/content"}],
+    "file": [{"memo_block_7": "https://example.invalid/photo.jpg"}],
+    "head_text": [],
+    "headid": "0"
+  }
+]

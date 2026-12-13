@@ -1,0 +1,8 @@
+[
+  {
+    "gall_info": [{"gall_title": "프로그래밍", "category": "1", "file_cnt": "20", "file_size": 1024, "no_write": "N", "captcha": 0, "is_minor": "Y", "is_mini": false, "managerskill": "0", "head_text": [{"no": "0", "name": "일반", "level": 0, "selected": "Y"}]}],
+    "gall_list": [{"no": "4294967300", "subject": "Rust &amp; Kotlin", "name": "작성자", "user_id": "author-id", "ip": "", "hit": "1234", "recommend": 12, "total_comment": "3", "date_time": "2026.12.11 13:00:00", "img_icon": "Y", "headtext": "일반", "best_chk": "N", "future_field": true}],
+    "ser_pos": "next-search-position",
+    "pageLastHeadnum": "77"
+  }
+]
